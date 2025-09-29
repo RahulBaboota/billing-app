@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "name": "ORAGUD MOUTH WASH",
+      "mrp": 196,
+      "hsn_code": "30049069",
+      "expiry": "10/26",
+      "batch_no": "SL-240246"
+    },
+    {
+      "name": "METRO-CL GEL",
+      "mrp": 112,
+      "hsn_code": "30049099",
+      "expiry": "05/27",
+      "batch_no": "317B"
+    },
+    {
+      "name": "M4GUD-625 TABS",
+      "mrp": 224,
+      "hsn_code": "30049069",
+      "expiry": "02/27",
+      "batch_no": "STB-2500713"
+    },
+    {
+      "name": "GEN-BIO TABS",
+      "mrp": 590,
+      "hsn_code": "21061000",
+      "expiry": "12/26",
+      "batch_no": "A-0102/25"
+    },
+    {
+      "name": "DENZ FOAM",
+      "mrp": 236,
+      "hsn_code": "85098000",
+      "expiry": "08/27",
+      "batch_no": "B25LA003"
+    },
+    {
+      "name": "ACISEC-DSR CAPS",
+      "mrp": 134,
+      "hsn_code": "30049069",
+      "expiry": "10/26",
+      "batch_no": "LC-7755F"
+    }
+  ]
+}
