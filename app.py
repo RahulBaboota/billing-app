@@ -183,21 +183,19 @@ def main():
 
                                 # Generate unique filename with timestamp
                                 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-                                pdf_filename = f"invoice_{timestamp}.pdf"
+                                html_filename = f"invoice_{timestamp}.html"
 
                                 # Generate PDF from HTML
-                                pdf_bytes = html_to_pdf(tool_content)
+                                # pdf_bytes = html_to_pdf(tool_content)
 
-                                if pdf_bytes:
-                                    st.download_button(
-                                        label="📄 Download PDF Invoice",
-                                        data=pdf_bytes,
-                                        file_name=pdf_filename,
-                                        mime="application/pdf",
-                                        key=f"download_pdf_{timestamp}"
-                                    )
-                                else:
-                                    st.error("❌ PDF generation failed")
+                               
+                                st.download_button(
+                                    label="📄 Download PDF Invoice",
+                                    data=tool_content,
+                                    file_name=html_filename,
+                                    mime="application/html",
+                                    key=f"download_html_{timestamp}"
+                                )
 
                     # Invoice generation status already shown above when tool content is displayed
 
